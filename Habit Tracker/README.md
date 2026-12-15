@@ -1,4 +1,4 @@
-# Pixela Cycling Tracker
+# Habit Tracker
 
 A small Python script that logs my daily cycling distance to a [Pixela](https://pixe.la) graph, so I can see my consistency as a contribution-style heatmap.
 
