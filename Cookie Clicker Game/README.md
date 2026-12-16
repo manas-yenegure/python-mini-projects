@@ -1,6 +1,6 @@
-# Cookie Clicker Bot
+# Cookie Clicker Game
 
-A Selenium bot that plays [Cookie Clicker](https://ozh.github.io/cookieclicker/) for you. It clicks the big cookie nonstop and, every few seconds, buys the most expensive upgrade it can afford. When time runs out, it prints your final cookie count.
+A Selenium bot that plays for you. It clicks the big cookie nonstop and, every few seconds, buys the most expensive upgrade it can afford. When time runs out, it prints your final cookie count.
 
 ## Project structure
 
