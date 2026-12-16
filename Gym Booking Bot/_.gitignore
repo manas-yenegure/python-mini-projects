@@ -1,0 +1,18 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# selenium browser profile
+chrome_profile/
+
+# editors / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
