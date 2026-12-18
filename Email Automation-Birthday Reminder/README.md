@@ -204,13 +204,14 @@ You should also add sensitive configuration files to `.gitignore` when necessary
 ### Step 1 – Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 ### Step 2 – Open the project
 
 ```bash
-cd Birthday-Wisher
+cd python-mini-projects
+cd "Email Automation-Birthday Reminder"
 ```
 
 ### Step 3 – Install dependencies
