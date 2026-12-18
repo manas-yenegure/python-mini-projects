@@ -29,19 +29,20 @@ Caesar-Cipher/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/Caesar-Cipher.git
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 2. Navigate to the project folder:
 
 ```bash
-cd Caesar-Cipher
+cd python-mini-projects
+cd "Caesar Cipher"
 ```
 
 3. Run the program:
 
 ```bash
-python main.py
+python Caesar Cipher.py
 ```
 
 ## Example
