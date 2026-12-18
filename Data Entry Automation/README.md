@@ -1,4 +1,4 @@
-# Rental Data Entry Automation
+# Data Entry Automation
 
 Scrapes rental listings (address, price and link) with BeautifulSoup, then uses Selenium to submit each one into a Google Form, which feeds a Google Sheet.
 
@@ -19,8 +19,9 @@ rental-form-automation/
 
 1. Clone the repo and enter the folder:
    ```bash
-   git clone https://github.com/<your-username>/rental-form-automation.git
-   cd rental-form-automation
+   git clone https://github.com/manas-yenegure/python-mini-projects.git
+   cd python-mini-projects
+   cd "Data Entry Automation"
    ```
 
 2. Create and activate a virtual environment:
