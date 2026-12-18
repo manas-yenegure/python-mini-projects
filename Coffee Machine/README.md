@@ -164,19 +164,20 @@ python --version
 Clone the repository:
 
 ```bash
-git clone python-mini-projects
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd Coffee-Machine
+cd python-mini-projects
+cd "Coffee Machine"
 ```
 
 Run the program:
 
 ```bash
-python main.py
+python Coffee Machine.py
 ```
 
 ## Python Concepts Practiced
