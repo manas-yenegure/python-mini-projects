@@ -118,7 +118,14 @@ Make sure Python 3 is installed on your computer.
 ## How to Run
 
 1. Download or clone this project.
+```bash
+    git clone https://github.com/manas-yenegure/python-mini-projects.git
+```
 2. Open the project folder in your code editor or terminal.
+```bash
+    cd python-mini-projects
+    cd "Turtle Crossing Game"
+```
 3. Run the main file:
 
 ```bash
