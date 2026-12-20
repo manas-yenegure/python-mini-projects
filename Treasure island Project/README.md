@@ -36,13 +36,14 @@ Treasure-Island/
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/your-username/Treasure-Island.git
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 2. Navigate to the project folder:
 
 ```bash
-cd Treasure-Island
+cd python-mini-projects
+cd "Treasure island Project"
 ```
 
 3. Run the program:
