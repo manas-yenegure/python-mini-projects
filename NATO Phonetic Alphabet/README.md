@@ -29,7 +29,7 @@ This project was created as part of my Python learning journey to practice **Pan
 ```text
 NATO-Phonetic-Alphabet/
 │
-├── main(7).py
+├── main.py
 ├── nato_phonetic_alphabet.csv
 └── README.md
 ```
@@ -85,13 +85,14 @@ The program then asks for another word.
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd NATO-Phonetic-Alphabet
+cd python-mini-projects
+cd "NATO Phonetic Alphabet"
 ```
 
 ### 3. Install Pandas
@@ -103,7 +104,7 @@ pip install pandas
 ### 4. Run the Program
 
 ```bash
-python "main(7).py"
+python "main.py"
 ```
 
 ## Requirements
