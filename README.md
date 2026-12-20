@@ -50,7 +50,7 @@ Each project is stored in its own folder and contains its own `README.md` with p
 1. Clone the repository
 
 ```bash
-git clone https://github.com/YourUsername/python-mini-projects.git
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 2. Open any project folder.
