@@ -23,8 +23,10 @@ pixela-cycling-tracker/
 
 1. Clone the repo and move into it
    ```bash
-   git clone https://github.com/<your-username>/pixela-cycling-tracker.git
-   cd pixela-cycling-tracker
+   git clone https://github.com/manas-yenegure/python-mini-projects.git
+   cd python-mini-projects
+   cd "Habit Tracker"
+   python main.py
    ```
 
 2. Install dependencies
