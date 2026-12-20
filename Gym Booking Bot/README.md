@@ -22,8 +22,9 @@ gym-booking-bot/
 
 1. Clone the repo
    ```bash
-   git clone https://github.com/<your-username>/gym-booking-bot.git
-   cd gym-booking-bot
+   git clone https://github.com/manas-yenegure/python-mini-projects.git
+   cd python-mini-projects
+   cd "Gym Booking Bot"
    ```
 
 2. Create and activate a virtual environment
