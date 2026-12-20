@@ -32,13 +32,14 @@ python-true-false-quiz/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/manas-yenegure/quiz-brain.git
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd quiz-brain
+cd python-mini-projects
+cd "Quiz brains"
 ```
 
 ### 3. Run the program
