@@ -41,19 +41,20 @@ Silent Auction/
 2. Clone this repository.
 
 ```bash
-git clone https://github.com/your-username/Python-Mini-Projects.git
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 3. Navigate to the project folder.
 
 ```bash
+cd python-mini-projects
 cd "Silent Auction"
 ```
 
 4. Run the program.
 
 ```bash
-python main.py
+python Silent Auction System.py
 ```
 
 ## Example Output
