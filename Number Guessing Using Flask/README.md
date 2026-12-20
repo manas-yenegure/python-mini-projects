@@ -19,8 +19,11 @@ number-guessing-flask/
 
 1. Clone the repo and enter the folder:
    ```bash
-   git clone https://github.com/<your-username>/number-guessing-flask.git
-   cd number-guessing-flask
+    git clone https://github.com/manas-yenegure/python-mini-projects.git
+    cd python-mini-projects
+    cd "Number Guessing Using Flask"
+    pip install flask
+    python main.py
    ```
 
 2. Create and activate a virtual environment:
