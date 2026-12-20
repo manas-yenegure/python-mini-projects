@@ -92,13 +92,14 @@ Project documentation.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/pomodoro-timer.git
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 ### 2. Navigate to the Project
 
 ```bash
-cd pomodoro-timer
+cd python-mini-projects
+cd "Pomodoro Technique"
 ```
 
 ### 3. Make Sure Python Is Installed
