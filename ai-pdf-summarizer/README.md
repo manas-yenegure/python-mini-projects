@@ -45,12 +45,10 @@ ai-pdf-summarizer/
    cd python-mini-projects
    cd "ai pdf summarizer"
    ```
-
 2. Install dependencies
    ```bash
    python -m pip install -r requirements.txt
    ```
-
 3. Create a `.env` file in this folder
    ```
    GEMINI_API_KEY=your_key
