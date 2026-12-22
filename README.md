@@ -1,77 +1,87 @@
-#  Python Mini Projects
+# Python Mini Projects
 
-A collection of beginner-friendly Python mini projects built while learning Python. This repository serves as a portfolio of practical exercises and applications that demonstrate core Python programming concepts.
+A collection of beginner-friendly Python mini projects that serves as a portfolio of practical exercises and applications demonstrating core Python programming concepts.
 
 ## 📖 About
 
-This repository contains a variety of Python mini projects organized into separate folders. Each project is self-contained and includes its own source code and documentation.
+This repository contains 35+ Python mini projects, each in its own folder. Every project is self-contained, with its own source code and its own `README.md`.
 
-The purpose of this repository is to:
+## 📂 Repository Structure
 
-- Practice Python programming
-- Improve problem-solving skills
-- Build hands-on projects
-- Strengthen programming fundamentals
-- Track my learning journey
+Every project is a separate folder at the top level of the repository.
+
+```
+python-mini-projects/
+│
+├── project-folder-1/
+│   ├── main.py            # Main source code
+│   ├── README.md          # What the project does + how to run it
+│   └── ...                # Any extra files (data, images, requirements.txt)
+│
+├── project-folder-2/
+│   ├── main.py
+│   └── README.md
+│
+├── ... (35+ project folders)
+│
+├── README.md              # You are here: overview of the whole repository
+└── .gitignore
+```
+
+To explore a project, open its folder and read the `README.md` inside. It explains what the project does, its features, and how to run it.
+
+## 🚀 Getting Started
+
+**Prerequisites:** [Python 3.8 or higher](https://www.python.org/downloads/) and Git.
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/manas-yenegure/python-mini-projects.git
+   cd python-mini-projects
+   ```
+
+2. Open any project folder:
+
+   ```bash
+   cd project-folder-name
+   ```
+
+3. Follow the instructions in that project's `README.md`. For most projects, that means:
+
+   ```bash
+   pip install -r requirements.txt   # only if the project has this file
+   python main.py
+   ```
+
+   On some systems you may need `python3` instead of `python`. Some projects use only Python's standard library and need no installation.
 
 ## 🛠️ Skills Covered
 
 - Variables and Data Types
 - User Input and Output
-- Conditional Statements
-- Loops
+- Conditional Statements and Loops
 - Functions
 - Lists, Tuples, and Dictionaries
 - String Manipulation
-- Modules and Packages
-- Random Module
+- Modules and Packages (`random`, `time`, `datetime`)
 - File Handling
-- Basic Algorithms
-- Problem Solving
+- Error Handling
+- Object-Oriented Programming
+- GUI and Graphics (`tkinter`, `turtle`)
+- Working with APIs (`requests`)
+- Basic Algorithms and Problem Solving
+- Version Control with Git and GitHub
 
-## 📂 Repository Structure
+## 🙏 Acknowledgements
 
-```
-python-mini-projects/
-│
-├── Project Folder 1/
-├── Project Folder 2/
-├── Project Folder 3/
-├── ...
-│
-├── README.md
-└── .gitignore
-```
-
-Each project is stored in its own folder and contains its own `README.md` with project-specific information.
-
-## 🚀 Getting Started
-
-1. Clone the repository
-
-```bash
-git clone https://github.com/YourUsername/python-mini-projects.git
-```
-
-2. Open any project folder.
-
-3. Follow the instructions in that project's `README.md`.
-
-## 🎯 Goals
-
-- Build a strong Python foundation
-- Write clean and readable code
-- Learn by building practical projects
-- Continuously improve programming skills
-
-## 📈 Future Plans
-
-As I continue learning Python, new mini projects will be added to this repository.
-
-## 🤝 Contributing
-
-Suggestions and improvements are always welcome.
+All projects were built while following **[100 Days of Code: The Complete Python Pro Bootcamp](https://www.udemy.com/course/100-days-of-code/)** by Dr. Angela Yu on Udemy.
 
 ## 👨‍💻 Author
 
 **Manas Yenegure**
+
+- GitHub: [@manas-yenegure](https://github.com/manas-yenegure)
+- LinkedIn: [Manas Yenegure](https://www.linkedin.com/in/manas-yenegure/)
+
+⭐ If you find this repository useful, consider giving it a star!

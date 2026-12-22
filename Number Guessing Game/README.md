@@ -20,7 +20,7 @@ This project was created as part of my Python learning journey to practice funct
 ```
 python-number-guessing-game/
 │
-├── main.py
+├── Number Guessing Game.py
 └── README.md
 ```
 
@@ -29,19 +29,20 @@ python-number-guessing-game/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/manas-yenegure/python-number-guessing-game.git
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd python-number-guessing-game
+cd python-mini-projects
+cd "Number Guessing Game"
 ```
 
 ### 3. Run the program
 
 ```bash
-python main.py
+python Number Guessing Game.py
 ```
 
 ## Example Gameplay

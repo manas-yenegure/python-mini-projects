@@ -128,13 +128,14 @@ The actual values should **never be committed to GitHub**.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/manas-yenegure/Daily-Motivation-Email.git
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 ### 2. Navigate into the project
 
 ```bash
-cd Daily-Motivation-Email
+cd python-mini-projects
+cd "Daily Motivation Email"
 ```
 
 ### 3. Run the program

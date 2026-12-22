@@ -25,7 +25,7 @@ A simple Python project that generates a random password based on the number of 
 ```
 PyPassword-Generator/
 │
-├── main.py        # Main Python program
+├── Password Generator.py        # Main Python program
 └── README.md      # Project documentation
 ```
 
@@ -40,19 +40,20 @@ PyPassword-Generator/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/PyPassword-Generator.git
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 2. Navigate to the project folder:
 
 ```bash
-cd PyPassword-Generator
+cd python-mini-projects
+cd "Password Generator"
 ```
 
 3. Run the program:
 
 ```bash
-python main.py
+python password Generator.py
 ```
 
 ## Example Output

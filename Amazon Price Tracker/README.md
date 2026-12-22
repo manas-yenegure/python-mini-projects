@@ -17,10 +17,10 @@ amazon-price-tracker/
 
 1. Clone the repo
    ```bash
-   git clone https://github.com/<your-username>/amazon-price-tracker.git
-   cd amazon-price-tracker
+   git clone https://github.com/manas-yenegure/python-mini-projects.git
+   cd python-mini-projects
+   cd "Amazon Price Tracker"
    ```
-
 2. Install dependencies
    ```bash
    pip install -r requirements.txt

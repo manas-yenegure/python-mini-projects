@@ -68,7 +68,7 @@ Add a screenshot of your application here after taking one:
 ```text
 MyPass-Password-Manager/
 │
-├── Password_Manager_Upgraded.py
+├── main.py
 ├── logo.png
 ├── README.md
 ├── requirements.txt
@@ -86,13 +86,15 @@ MyPass-Password-Manager/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/MyPass-Password-Manager.git
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 ### 2. Navigate to the project
 
 ```bash
-cd MyPass-Password-Manager
+cd python-mini-projects
+cd "Password Manager 2"
+python main.py
 ```
 
 ### 3. Install the dependency

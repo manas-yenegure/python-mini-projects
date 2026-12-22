@@ -20,8 +20,18 @@ A Python project that monitors the daily closing price of a selected stock. When
 ## Setup
 
 1. Clone this repository or download the project.
+     ```bash
+   git clone https://github.com/manas-yenegure/python-mini-projects.git
+   ```
 2. Open a terminal in the project directory.
-3. Create and activate a virtual environment (recommended):
+    ```bash
+    cd python-mini-projects
+    cd "Stock News Monitoring System"
+    pip install requests python-dotenv twilio
+    
+    ```
+   
+4. Create and activate a virtual environment (recommended):
 
    ```bash
    python -m venv .venv
@@ -39,13 +49,13 @@ A Python project that monitors the daily closing price of a selected stock. When
    source .venv/bin/activate
    ```
 
-4. Install dependencies:
+5. Install dependencies:
 
    ```bash
    pip install -r requirements.txt
    ```
 
-5. Create your local environment file by copying `.env.example` to `.env`:
+6. Create your local environment file by copying `.env.example` to `.env`:
 
    Windows PowerShell:
 
@@ -59,7 +69,7 @@ A Python project that monitors the daily closing price of a selected stock. When
    cp .env.example .env
    ```
 
-6. Open `.env` and enter your own API keys, Twilio credentials, and phone numbers. Never commit `.env` to GitHub.
+7. Open `.env` and enter your own API keys, Twilio credentials, and phone numbers. Never commit `.env` to GitHub.
 
 ## Run
 

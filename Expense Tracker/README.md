@@ -39,15 +39,19 @@ Expense-Tracker/
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/manas_yenegure/Expense-Tracker.git
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
-2. Open the project folder.
+2. Navigate to the project folder
+```bash
+cd python-mini-projects
+cd "Expense Tracker"
+```
 
-3. Run the program:
+4. Run the program:
 
 ```bash
-python main.py
+python Expense Tracker.py
 ```
 
 4. Enter your daily budget and start tracking your expenses.

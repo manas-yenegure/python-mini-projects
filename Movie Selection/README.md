@@ -25,8 +25,10 @@ top-100-movies-scraper/
 
 1. Clone the repo
    ```bash
-   git clone https://github.com/<your-username>/top-100-movies-scraper.git
-   cd top-100-movies-scraper
+   git clone https://github.com/manas-yenegure/python-mini-projects.git
+   cd python-mini-projects
+   cd "Movie Selection"
+   python main.py
    ```
 
 2. Install dependencies

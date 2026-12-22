@@ -73,13 +73,14 @@ The snake is initially created with three segments and moves continuously across
 ### 1. Clone the Repository
 
 ```bash
-git clone <https://github.com/manas-yenegure/python-mini-project>
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 ### 2. Open the Project Folder
 
 ```bash
-cd Snake-Game
+cd python-mini-projects
+cd "Snake Game"
 ```
 
 ### 3. Run the Game

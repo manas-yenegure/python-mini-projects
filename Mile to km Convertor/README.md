@@ -68,19 +68,20 @@ Tkinter usually comes bundled with standard Python installations.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/manas-yenegure/mile-to-kilometer-converter.git
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-cd mile-to-kilometer-converter
+cd python-mini-projects
+cd "Mile to km Convertor"
 ```
 
 3. Run the Python program:
 
 ```bash
-python main.py
+python mile to km Convertor.py
 ```
 
 ## Usage

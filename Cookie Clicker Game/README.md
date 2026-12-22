@@ -22,8 +22,9 @@ cookie-clicker-bot/
 
 1. Clone the repo
    ```bash
-   git clone https://github.com/<your-username>/cookie-clicker-bot.git
-   cd cookie-clicker-bot
+   git clone https://github.com/manas-yenegure/python-mini-projects.git
+   cd python-mini-projects
+   cd "Cookie Clicker Game"
    ```
 
 2. Create and activate a virtual environment

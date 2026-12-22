@@ -33,19 +33,20 @@ Python-Blackjack-Game/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/manas-yenegure/Python-Blackjack-Game.git
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd Python-Blackjack-Game
+cd python-mini-projects
+cd "Black Jack Capstone"
 ```
 
 ### 3. Run the program
 
 ```bash
-python main.py
+python "Black Jack Capstone.py"
 ```
 
 ## How to Play

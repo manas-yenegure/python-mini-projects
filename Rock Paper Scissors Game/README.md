@@ -32,19 +32,20 @@ Rock-Paper-Scissors/
 1. Clone this repository.
 
 ```bash
-git clone https://github.com/manas-yenegure/Rock-Paper-Scissors.git 
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 2. Navigate to the project folder.
 
 ```bash
-cd Rock-Paper-Scissors
+cd python-mini-projects
+cd "Rock Paper Scissors Game"
 ```
 
 3. Run the Python file.
 
 ```bash
-python main.py
+python Rock Paper Scissors Game.py
 ```
 
 ---

@@ -95,19 +95,20 @@ This project demonstrates how dictionaries can store functions as values, making
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/manas-yenegure/Python-Calculator.git
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
 2. Navigate to the project folder:
 
 ```bash
-cd Python-Calculator
+cd python-mini-projects
+cd Calculator
 ```
 
 3. Run the program:
 
 ```bash
-python main.py
+python Calculator.py
 ```
 
 ## Future Improvements

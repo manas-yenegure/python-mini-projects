@@ -84,23 +84,17 @@ When a word is marked as known, the updated list is saved to `words_to_learn.csv
 
 ## How to Run
 
-### Prerequisites
-
-Make sure Python is installed on your computer.
-
-Install Pandas if you don't already have it:
+1. Clone the repository
+```bash
+git clone https://github.com/manas-yenegure/python-mini-projects.git
+```
+2. Navigate to the project folder
 
 ```bash
-pip install pandas
+cd python-mini-projects
+cd "Flash Card"
 ```
-
-Tkinter is usually included with standard Python installations.
-
-### Run the Application
-
-Clone or download the project and make sure the folder structure is maintained.
-
-Then run:
+3. Run the program
 
 ```bash
 python main.py

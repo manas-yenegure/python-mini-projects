@@ -43,20 +43,16 @@ U.S. States Game/
 ### 1. Install Python
 Make sure Python is installed on your computer.
 
-### 2. Install Pandas
-Open your terminal and run:
-
+### 2. Clone the repository
 ```bash
-pip install pandas
+git clone https://github.com/manas-yenegure/python-mini-projects.git
 ```
 
-### 3. Keep the Project Files Together
-Make sure these files are in the same project folder:
+### 3. Navigate to the project folder
 
-```text
-main.py
-50_states.csv
-blank_states_img.gif
+```bash
+cd python-mini-projects
+cd "Finding Missing States Game"
 ```
 
 ### 4. Run the Game
