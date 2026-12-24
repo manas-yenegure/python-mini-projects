@@ -75,7 +75,7 @@ To explore a project, open its folder and read the `README.md` inside. It explai
 
 ## 🙏 Acknowledgements
 
-All projects were built while following **[100 Days of Code: The Complete Python Pro Bootcamp](https://www.udemy.com/course/100-days-of-code/)** by Dr. Angela Yu on Udemy.
+Most of the projects were built while following **[100 Days of Code: The Complete Python Pro Bootcamp](https://www.udemy.com/course/100-days-of-code/)** by Dr. Angela Yu on Udemy.
 
 ## 👨‍💻 Author
 
